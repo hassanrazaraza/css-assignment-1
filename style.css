@@ -1,0 +1,37 @@
+/* Apply background color to whole page */
+body {
+  background-color: #f8f3e7;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: center;
+}
+
+/* Style for headings */
+h1 {
+  color: #1e64b4;
+  font-size: 40px;
+}
+
+h2 {
+  color: #2f4f4f;
+  font-size: 35px;
+}
+
+/* Paragraph colors using different methods */
+.abc {
+  color: rgb(129, 16, 16);
+  font-size: 20px;
+}
+
+p {
+  color: rgb(241, 136, 7);
+  font-size: 15px;
+}
+/* Div with border and background */
+div {
+  background-color: #ffcc99;
+  border: 10px solid #cc6600;
+  width: 200px;
+  margin: 20px auto;
+  padding: 15px;
+  font-size: 20px;
+}
